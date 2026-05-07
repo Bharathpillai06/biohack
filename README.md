@@ -1,1 +1,7 @@
-# biohack
+# BioHack_2026
+A repo containing all our materials for the OSU biohack 2026.
+
+The challenge at hand was as follows:
+Many viable donor organs are discarded or fail after transplant due to subjective viability assessment and inadequate preservation during transport. The lack of real-time, objective metrics, and physiologic monitoring leads to missed transplant opportunities and preventable graft failure despite ongoing organ shortages- how can we extend donor organ viability?
+
+We chose to focus on kidneys and tackle two main problems- the high rate of biopsies which take time, resources, and increase the risk of discard, as well as real-time tracking. Our solution was to integrate dynamic Optical Coherence Tomography (D-OCT) with ultrasound and utilize vector embedding to assign mathematical values to the imaging. A custom neural network was then trained on these values to interpret images and determine if kidneys are viable or not in under one second. D-OCT has been used for retinal imaging commercially since 1996 and has been used in ophthalmology since then but has yet to become the standard for kidney evaluation. Our algorithm can efficiently and accurately detect arteriolar and interstitial fibrosis as well as tubular atrophy, delivering the same information as a biopsy but without the risk or resources associated with one. Additionally, we drafted a product which would utilize D-OCT for real time tracking using our algorithm through the transportation process, which can be used in conjunction with machine perfusion from the point of extraction until it's ready to be transplanted. 
